@@ -201,7 +201,8 @@ Para dúvidas ou sugestões sobre o curso, abra uma [issue](https://github.com/r
 - **Nov 2024**: Criação do curso completo
 - **Nov 2024**: Adição de referências bibliográficas completas
 - **Nov 2024**: Correção de imagens quebradas no Módulo 4
+- **Set 2026**: Reestruturação completa da diagramação — figuras centralizadas com legendas numeradas e créditos de fonte, navegação entre módulos, badges do Colab, novos diagramas originais para os Módulos 4, 5, 6 e 10 e restauração da formatação dos Módulos 7–9 (ver [FONTES_IMAGENS.md](FONTES_IMAGENS.md))
 
 ---
 
-**Última atualização**: Novembro 2024
+**Última atualização**: Setembro 2026
