@@ -33,9 +33,19 @@ Exceções com fonte externa identificada:
 
 ---
 
-## 📐 Módulos 4, 5, 6 e 10: Diagramas Originais do Curso
+## 📐 Diagramas Originais do Curso
 
 Os diagramas a seguir foram **criados especificamente para este curso** (matplotlib, identidade visual própria) e podem ser reutilizados livremente com atribuição ao curso:
+
+### Módulo 1 — Introdução
+- `processamento_vs_visao.png` — Processamento de imagem × visão computacional
+- `bloco_residual.png` — O bloco residual da ResNet (skip connection)
+
+### Módulo 2 — Processamento de Imagem
+- `operacoes_geometricas.png` — Translação, rotação, escala e reflexão
+
+### Módulo 3 — Deep Learning
+- `funcoes_ativacao.png` — Curvas de ReLU, sigmoid e tanh
 
 ### Módulo 4 — Transfer Learning
 - `aplicacoes_praticas.png` — Transfer learning na prática (4 domínios)
@@ -59,6 +69,12 @@ Os diagramas a seguir foram **criados especificamente para este curso** (matplot
 - `desafios_ocr.png` — Desafios e mitigação
 - `aplicacoes_praticas_ocr.png` — OCR no mercado
 
+### Módulo 7 — GANs e VAEs
+- `evolucao_geracao_sintetica.png` — Linha do tempo da geração sintética
+
+### Módulo 8 — Vision Transformers
+- `mecanismo_atencao.png` — O mecanismo de atenção (Q, K, V)
+
 ### Módulo 10 — Projeto Final
 - `descricao_projeto_final.png` — Visão geral do sistema multimodal
 - `arquitetura_sistema.png` — Arquitetura modular
@@ -76,11 +92,6 @@ Os diagramas a seguir foram **criados especificamente para este curso** (matplot
 - Fonte: [TensorFlow — DCGAN Tutorial](https://www.tensorflow.org/tutorials/generative/dcgan)
 - URL: `https://github.com/tensorflow/docs/blob/master/site/en/tutorials/generative/images/gan_diagram.png?raw=true`
 - Licença: Apache 2.0
-
-**Progresso das GANs (rostos sintéticos 2014–2018)**
-- Fonte: compilação de Ian Goodfellow, via artigo educacional no Medium
-- URL: `https://miro.medium.com/v2/resize:fit:1200/1*UdOybs9wOe3zW8vDAfj9VA@2x.png`
-- Uso: educacional
 
 **Arquitetura GAN**
 - Fonte: [Google Machine Learning Crash Course — GANs](https://developers.google.com/machine-learning/gan)
@@ -106,15 +117,10 @@ Os diagramas a seguir foram **criados especificamente para este curso** (matplot
 - URL: `https://jalammar.github.io/images/t/transformer_self-attention_visualization.png`
 - Crédito: Jay Alammar; uso educacional com atribuição
 
-**Mecanismo de atenção (Q, K, V)**
-- Fonte: [Dive into Deep Learning (d2l.ai)](https://d2l.ai/chapter_attention-mechanisms-and-transformers/)
-- URL: `https://d2l.ai/_images/attention-output.svg`
-- Licença: CC BY-SA 4.0
-
-**Linha do tempo dos transformers**
-- Fonte: artigo educacional no Medium
+**Arquitetura Transformer original**
+- Fonte: Vaswani et al., 2017 — [Attention Is All You Need](https://arxiv.org/abs/1706.03762), via artigo educacional no Medium
 - URL: `https://miro.medium.com/v2/resize:fit:1400/1*BHzGVskWGS_3jEcYYi6miQ.png`
-- Uso: educacional
+- Uso: educacional, figura do paper original
 
 **Arquitetura do Vision Transformer**
 - Fonte: [Google Research — Vision Transformer](https://github.com/google-research/vision_transformer)
