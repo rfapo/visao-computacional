@@ -8,7 +8,9 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-urls=$(grep -ho 'https://cdn\.jsdelivr\.net/gh/rfapo/visao-computacional@main/images/[^"]*' curso/*.ipynb | sort -u)
+# Nota: no JSON dos notebooks as aspas são escapadas (\"), então a URL termina
+# em barra invertida se o padrão não a excluir — daí o [^"\\]* abaixo.
+urls=$(grep -ho 'https://cdn\.jsdelivr\.net/gh/rfapo/visao-computacional@main/images/[^"\\]*' curso/*.ipynb | sort -u)
 
 total=$(echo "$urls" | wc -l | tr -d ' ')
 echo "Purgando $total imagens no jsDelivr..."
